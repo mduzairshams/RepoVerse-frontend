@@ -1,0 +1,28 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid white;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  margin-right: 0;
+}
+img {
+  width: 7%;
+  border-radius: 100%;
+}
+nav div {
+  display: flex;
+}
+nav p{
+  color: white;
+  margin-left: 50px;
+  font-weight: bold;
+}
+nav p:hover,
+nav h3:hover{
+    text-decoration: underline;
+}
+nav h3{
+    color: white;
+    margin-left: 15px;
+}
